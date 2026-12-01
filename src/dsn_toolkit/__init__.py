@@ -1,4 +1,4 @@
-"""Deep Skill Networks course toolkit.
+"""Deep Skills Network course toolkit.
 
 Modules:
 - config: one place for provider/model choice, with a local fallback and guardrails
