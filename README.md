@@ -1,6 +1,6 @@
 # shared-toolkit
 
-Reusable building blocks for every lab and capstone in the Deep Skill Networks AI Engineering & FDE Program. Labs import it as a **pinned** package; never copy its code into a module repo.
+Reusable building blocks for every lab and capstone in the Deep Skills Network AI Engineering & FDE Program. Labs import it as a **pinned** package; never copy its code into a module repo.
 
 | Module | What it gives you | Course link |
 |---|---|---|
