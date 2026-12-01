@@ -15,7 +15,7 @@ Reusable building blocks for every lab and capstone in the Deep Skill Networks A
 
 ```bash
 # in a lab or capstone repo (pin a tag; never track main)
-uv add "dsn-toolkit @ git+https://github.com/deep-skill-networks/shared-toolkit@v0.1.0"
+uv add "dsn-toolkit @ git+https://github.com/deep-skills-network/shared-toolkit@v0.1.0"
 ```
 
 Requires Python 3.11+. The only runtime dependency is PyYAML.
@@ -72,7 +72,7 @@ Releases are tagged `vX.Y.Z`. Labs pin a tag, and each cohort's repos are tagged
 **Sanjay Negi** brings 22+ years of industry experience and helps experienced software engineers and technology leaders transition into high-value AI roles, including **AI Engineer**, **Forward Deployed Engineer** and **GenAI Architect**. He has trained more than 1,100 experienced engineers.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/deep-skill-networks/course-hub/main/assets/brand/skillupwithsanjay.png" alt="SkillUp with Sanjay logo" width="60">
+  <img src="https://raw.githubusercontent.com/deep-skills-network/course-hub/main/assets/brand/skillupwithsanjay.png" alt="SkillUp with Sanjay logo" width="60">
 </p>
 
 <p align="center"><strong>#SkillUpWithSanjay</strong></p>

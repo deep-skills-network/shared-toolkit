@@ -1,6 +1,6 @@
 # Conventions for Claude sessions in shared-toolkit
 
-Follow the org conventions in [`course-hub/CLAUDE.md`](https://github.com/deep-skill-networks/course-hub/blob/main/CLAUDE.md). Additionally:
+Follow the org conventions in [`course-hub/CLAUDE.md`](https://github.com/deep-skills-network/course-hub/blob/main/CLAUDE.md). Additionally:
 
 - This package is imported by every lab and capstone. Keep the public API stable within a minor version; breaking changes need a new minor version and a CHANGELOG entry.
 - Keep runtime dependencies minimal (PyYAML only today). Anything heavier goes behind an optional extra.
