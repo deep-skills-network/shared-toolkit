@@ -6,7 +6,7 @@ Dry run by default: prints what it would do. Pass --apply to call the GitHub RES
 Roster CSV columns: github_username,batch   (batch = b1 | b2 | b3)
 
     python scripts/provision.py roster.csv --cohort cohort-2027-01 \
-        --template deep-skill-networks/capstone-template --kind capstone [--apply]
+        --template deep-skills-network/capstone-template --kind capstone [--apply]
 
 Needs GITHUB_TOKEN with admin rights on the org (a fine-grained token or GitHub App token).
 Repo name pattern: <kind>-<cohort>-<username>, e.g. capstone-cohort-2027-01-asha-dev.
@@ -78,7 +78,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--cohort", required=True)
     ap.add_argument("--template", required=True, help="owner/repo of the template")
     ap.add_argument("--kind", required=True, help="capstone, m01, m02, ...")
-    ap.add_argument("--org", default="deep-skill-networks")
+    ap.add_argument("--org", default="deep-skills-network")
     ap.add_argument("--apply", action="store_true")
     args = ap.parse_args(argv)
 

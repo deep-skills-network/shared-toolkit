@@ -41,14 +41,14 @@ def test_provision_dry_run(tmp_path, capsys):
             "--cohort",
             "cohort-2027-01",
             "--template",
-            "deep-skill-networks/capstone-template",
+            "deep-skills-network/capstone-template",
             "--kind",
             "capstone",
         ]
     )
     out = capsys.readouterr().out
     assert code == 0
-    assert "deep-skill-networks/capstone-cohort-2027-01-asha-dev" in out
+    assert "deep-skills-network/capstone-cohort-2027-01-asha-dev" in out
     assert "Dry run: 2 repos" in out
 
 
