@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 — unreleased
+## 0.1.0
 - `config`: models.yaml loader with local fallback; rejects moving aliases and out-of-range temperature.
 - `evals`: checks, Wilson and bootstrap intervals, per-segment rates, CI gate, `dsn-eval` CLI.
 - `quiz`: schema validation, two-attempt weekly draws with spaced items, GIFT/CSV/Google Forms export, `dsn-quiz` CLI.
