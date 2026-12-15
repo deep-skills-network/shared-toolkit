@@ -113,6 +113,17 @@ def main(argv: list[str] | None = None) -> int:
             print(f"FAILED {name}: {status} {body.get('message')}", file=sys.stderr)
             failures += 1
             continue
+        # generate-from-template doesn't copy labels, so "submit" (needed to flag a PR for
+        # grading) doesn't exist on the new repo unless it's created explicitly here.
+        status, body = _call(
+            "POST",
+            f"/repos/{args.org}/{name}/labels",
+            token,
+            {"name": "submit", "color": "0E8A16", "description": "Add to a PR to trigger the official grader"},
+        )
+        if status not in (201, 422):  # 422 = already exists; safe to re-run
+            print(f"FAILED label on {name}: {status} {body.get('message')}", file=sys.stderr)
+            failures += 1
         status, body = _call(
             "PUT",
             f"/repos/{args.org}/{name}/collaborators/{s['user']}",
