@@ -119,7 +119,11 @@ def main(argv: list[str] | None = None) -> int:
             "POST",
             f"/repos/{args.org}/{name}/labels",
             token,
-            {"name": "submit", "color": "0E8A16", "description": "Add to a PR to trigger the official grader"},
+            {
+                "name": "submit",
+                "color": "0E8A16",
+                "description": "Add to a PR to trigger the official grader",
+            },
         )
         if status not in (201, 422):  # 422 = already exists; safe to re-run
             print(f"FAILED label on {name}: {status} {body.get('message')}", file=sys.stderr)
