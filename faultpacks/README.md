@@ -4,4 +4,4 @@ Learner-safe faults for self-paced practice (SP4 self-run game days). Each pack 
 `faults.yaml` plus a scoring sheet. Cohort game-day faults are **not** here; they live in
 the private `gameday-scenarios` repo.
 
-Packs are added from M03 onwards.
+No packs are published yet; they are added from M03 onwards.
